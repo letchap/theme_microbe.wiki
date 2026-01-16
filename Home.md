@@ -1,8 +1,1 @@
 Welcome to the theme_microbe wiki!
-
-
-Dryjanuary
-Parlons du dryjanuary. Encore une fois, ce que je lis sur les bénéfices de ce mois sans alcool ne correpsond pas tout à fait à mon vécu. Le principal argument que j'entends est : après un mois, on constaste une baisse de la consommation. Et bien chez moi, pas du tout. Après chaque épisode - je l'ai fait 4 années de suite - je repars de plus belle, voir pire. Le besoin de rattrapper le retard. En revanche, le gros bénéfice, ç'est la prise de conscience. Le dryjanuary m'a fait prendre conscience que l'alcool est un problème. 4 tentatives, 4 échecs à court terme car je consommais à nouveau de l'alcool en excès. En revanche, chaque année j'allais un peu plus loin que le seul mois de janvier. Aurais - je arrêté sans ces expériences d'abstinence, je n'en suis pas certain. Il est incompréhensible que cette initiative de santé publique ne soit pas soutenu par l'état.
-
-Booléen :
-Comment font les personnes qui ne fument qu'une cigarette par jour, qui ne boivent qu'un demi - verre de vin. Impossible. C'est tout ou rien. Quand j'ai arrêté de fumer il y a 25 ans, je fumais un paquet par jour. Quand je n'avais plus de cigarettes le dimanche soir, j'errai comme un fantôme à la recherche d'un tabac ouvert. Je ne suis pas passé par une phase de dinimution du tabac, j'ai tout arrêté d'un seul coup. Je sais que si je refume une seule cigarette, même 25 ans après, je suis foutu. C'est pareil pour l'alcool. Soit, je bois, beaucoup, soit je ne bois pas du tout. Il n'y a rien entre les deux états.
